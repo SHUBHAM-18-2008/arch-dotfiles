@@ -1,0 +1,159 @@
+@import "./colors.css";
+
+/* -- Global Styling -- */
+* {
+  border: none;
+  font-family: "JetBrainsMono Nerd Font";
+  font-weight: 600;
+  font-size: 13px;
+  color: @foreground;
+  min-height: 0;
+}
+
+window#waybar {
+  background: transparent;
+}
+
+window#waybar > box {
+  margin: 8px 10px 0 10px;
+  background: transparent;
+}
+
+/* -- Floating Islands (Left / Center / Right) -- */
+.modules-left,
+.modules-center,
+.modules-right {
+  background-color: alpha(@background, 0.88);
+  border: 1px solid alpha(@foreground, 0.14);
+  border-radius: 99px;
+  padding: 3px 10px;
+}
+
+/* -- Tooltip Styling -- */
+tooltip {
+  background: alpha(@background, 0.95);
+  border: 1px solid @selected;
+  border-radius: 12px;
+}
+
+tooltip label {
+  padding: 4px 6px;
+}
+
+/* -- General Module Spacing -- */
+#custom-idle_inhibitor,
+#workspaces,
+#window,
+#custom-cpuinfo,
+#memory,
+#custom-cpu,
+#clock,
+#custom-wifi,
+#network,
+#tray,
+#privacy,
+#language,
+#pulseaudio,
+#custom-backlight,
+#power-profiles-daemon,
+#battery,
+#custom-power {
+  padding: 2px 8px;
+  margin: 0 2px;
+  border-radius: 99px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* -- Interactive Hover Pills -- */
+#custom-idle_inhibitor:hover,
+#clock:hover,
+#pulseaudio:hover,
+#custom-backlight:hover,
+#power-profiles-daemon:hover,
+#custom-power:hover {
+  background-color: @selected;
+}
+
+/* -- Idle Inhibitor -- */
+#custom-idle_inhibitor {
+  font-size: 15px;
+  padding: 2px 10px;
+}
+
+/* -- Workspaces (Expanding Pill Style) -- */
+#workspaces {
+  padding: 2px 4px;
+}
+
+#workspaces button {
+  color: alpha(@foreground, 0.65);
+  background-color: transparent;
+  border-radius: 99px;
+  min-width: 22px;
+  padding: 2px 6px;
+  margin: 1px 2px;
+  transition: all 0.25s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+#workspaces button.active {
+  color: @foreground;
+  background-color: @active;
+  min-width: 34px;
+  padding: 2px 12px;
+}
+
+#workspaces button:hover {
+  color: @foreground;
+  background-color: @selected;
+}
+
+/* -- Window Title -- */
+#window {
+  color: alpha(@foreground, 0.85);
+  font-weight: 500;
+}
+
+/* -- Network -- */
+#network {
+  font-size: 12.5px;
+}
+
+/* -- Tray -- */
+#tray {
+  padding: 2px 8px;
+}
+
+#tray menu {
+  border-radius: 12px;
+  background: @background;
+  border: 1px solid @selected;
+}
+
+#tray menu menuitem {
+  border-radius: 8px;
+}
+
+#tray menu menuitem:hover {
+  background-color: @selected;
+}
+
+/* -- Privacy -- */
+#privacy {
+  background-color: alpha(#a6e3a1, 0.2);
+  color: #a6e3a1;
+  padding: 2px 10px;
+}
+
+/* -- Battery States -- */
+#battery.warning {
+  color: #f9da95;
+}
+
+#battery.critical {
+  color: #f7668f;
+}
+
+/* -- Power Button -- */
+#custom-power {
+  padding: 2px 10px;
+}

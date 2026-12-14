@@ -1,0 +1,11 @@
+antigravity-ide
+brave-bin
+darkly-bin
+matugen-bin
+qt5ct-kde
+qt6ct-kde
+vicinae-bin
+waypaper
+wlogout
+yay
+yay-debug
