@@ -1,11 +1,23 @@
+# AUR packages (installed via yay)
+# Install with: yay -S --needed --noconfirm - < aurlist.txt
+
 antigravity-ide
 brave-bin
+chatgpt-desktop
 darkly-bin
+google-chrome
+heroic-games-launcher-bin
 matugen-bin
+opencode
+pdfcraft-bin
 qt5ct-kde
 qt6ct-kde
+r8126-dkms
+ventoy-bin
 vicinae-bin
 waypaper
 wlogout
+winetricks
+woff2-font-awesome
+wordcraft-bin
 yay
-yay-debug

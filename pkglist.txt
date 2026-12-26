@@ -1,4 +1,5 @@
-# Official Arch packages needed to recreate this Hyprland desktop
+# Official Arch repository packages needed to recreate this Hyprland desktop
+# (AUR packages are in aurlist.txt)
 # Install with: sudo pacman -S --needed --noconfirm - < pkglist.txt
 
 adw-gtk-theme
@@ -11,13 +12,16 @@ bluez-utils
 brightnessctl
 btop
 discord
+dkms
 dolphin
 dunst
-dkms
+edk2-shell
 efibootmgr
+ethtool
 fastfetch
 flatpak
 frameworkintegration
+fuse2
 git
 github-cli
 gnome-keyring
@@ -35,6 +39,7 @@ intel-ucode
 inter-font
 iw
 kitty
+lib32-nvidia-utils
 libpulse
 libva-nvidia-driver
 linux
@@ -62,14 +67,17 @@ pipewire-jack
 pipewire-pulse
 polkit-gnome
 polkit-kde-agent
+pyside6
 qt5-wayland
 qt6-wayland
 rofi
 satty
 sbctl
+sddm
 slurp
 smartmontools
 sof-firmware
+steam
 sudo
 swaync
 thunar
@@ -77,15 +85,18 @@ trash-cli
 ttf-dejavu
 ttf-jetbrains-mono-nerd
 ttf-liberation
+umu-launcher
 unzip
 uwsm
 vim
+vlc
 waybar
-wmctrl
 wget
+winetricks
 wireplumber
 wl-clip-persist
 wl-clipboard
+wmctrl
 wofi
 wpa_supplicant
 xdg-desktop-portal-hyprland
