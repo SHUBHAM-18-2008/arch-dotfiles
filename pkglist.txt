@@ -1,3 +1,6 @@
+# Official Arch packages needed to recreate this Hyprland desktop
+# Install with: sudo pacman -S --needed --noconfirm - < pkglist.txt
+
 adw-gtk-theme
 awww
 base
@@ -6,11 +9,14 @@ blueman
 bluez
 bluez-utils
 brightnessctl
+btop
 discord
 dolphin
 dunst
+dkms
 efibootmgr
 fastfetch
+flatpak
 frameworkintegration
 git
 github-cli
@@ -27,11 +33,13 @@ hyprshot
 imagemagick
 intel-ucode
 inter-font
+iw
 kitty
 libpulse
 libva-nvidia-driver
 linux
 linux-firmware
+linux-headers
 lsd
 ly
 mkinitcpio
@@ -69,9 +77,11 @@ trash-cli
 ttf-dejavu
 ttf-jetbrains-mono-nerd
 ttf-liberation
+unzip
 uwsm
 vim
 waybar
+wmctrl
 wget
 wireplumber
 wl-clip-persist

@@ -1,0 +1,18 @@
+# backups created by install.sh
+*.backup-*
+/.config.backup-*/
+
+# editor / OS junk
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# python
+__pycache__/
+*.pyc
+
+# hyprland backups
+*.save
+*.lua.save

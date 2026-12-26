@@ -1,0 +1,21 @@
+{
+   "$schema": "https://vicinae.com/schemas/config.json",
+   "theme": {
+      "dark": {
+         "name": "matugen",
+         "icon_theme": "Papirus-Dark"
+      }
+   },
+   "font": {
+      "normal": {
+         "family": "Noto Sans",
+         "size": 12
+      }
+   },
+   "launcher_window": {
+      "opacity": 0.98,
+      "client_side_decorations": {
+         "enabled": true
+      }
+   }
+}

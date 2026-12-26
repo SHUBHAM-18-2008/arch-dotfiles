@@ -5,7 +5,7 @@
   border: none;
   font-family: "JetBrainsMono Nerd Font";
   font-weight: 600;
-  font-size: 13px;
+  font-size: 12px;
   color: @foreground;
   min-height: 0;
 }
@@ -15,7 +15,7 @@ window#waybar {
 }
 
 window#waybar > box {
-  margin: 8px 10px 0 10px;
+  margin: 2px 10px 0 10px;
   background: transparent;
 }
 
@@ -23,10 +23,10 @@ window#waybar > box {
 .modules-left,
 .modules-center,
 .modules-right {
-  background-color: alpha(@background, 0.88);
-  border: 1px solid alpha(@foreground, 0.14);
+  background-color: alpha(@background, 0.92);
+  border: 1px solid alpha(@foreground, 0.1);
   border-radius: 99px;
-  padding: 3px 10px;
+  padding: 2px 8px;
 }
 
 /* -- Tooltip Styling -- */
@@ -44,11 +44,7 @@ tooltip label {
 #custom-idle_inhibitor,
 #workspaces,
 #window,
-#custom-cpuinfo,
-#memory,
-#custom-cpu,
 #clock,
-#custom-wifi,
 #network,
 #tray,
 #privacy,
@@ -58,7 +54,7 @@ tooltip label {
 #power-profiles-daemon,
 #battery,
 #custom-power {
-  padding: 2px 8px;
+  padding: 2px 6px;
   margin: 0 2px;
   border-radius: 99px;
   transition: background-color 0.25s ease, color 0.25s ease;
@@ -76,21 +72,21 @@ tooltip label {
 
 /* -- Idle Inhibitor -- */
 #custom-idle_inhibitor {
-  font-size: 15px;
-  padding: 2px 10px;
+  font-size: 14px;
+  padding: 2px 8px;
 }
 
 /* -- Workspaces (Expanding Pill Style) -- */
 #workspaces {
-  padding: 2px 4px;
+  padding: 1px 4px;
 }
 
 #workspaces button {
   color: alpha(@foreground, 0.65);
   background-color: transparent;
   border-radius: 99px;
-  min-width: 22px;
-  padding: 2px 6px;
+  min-width: 20px;
+  padding: 1px 6px;
   margin: 1px 2px;
   transition: all 0.25s cubic-bezier(0.25, 1, 0.5, 1);
 }
@@ -98,8 +94,8 @@ tooltip label {
 #workspaces button.active {
   color: @foreground;
   background-color: @active;
-  min-width: 34px;
-  padding: 2px 12px;
+  min-width: 30px;
+  padding: 1px 10px;
 }
 
 #workspaces button:hover {
@@ -115,12 +111,12 @@ tooltip label {
 
 /* -- Network -- */
 #network {
-  font-size: 12.5px;
+  font-size: 12px;
 }
 
 /* -- Tray -- */
 #tray {
-  padding: 2px 8px;
+  padding: 2px 6px;
 }
 
 #tray menu {
@@ -141,7 +137,7 @@ tooltip label {
 #privacy {
   background-color: alpha(#a6e3a1, 0.2);
   color: #a6e3a1;
-  padding: 2px 10px;
+  padding: 2px 8px;
 }
 
 /* -- Battery States -- */
@@ -155,5 +151,5 @@ tooltip label {
 
 /* -- Power Button -- */
 #custom-power {
-  padding: 2px 10px;
+  padding: 2px 8px;
 }

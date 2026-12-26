@@ -48,8 +48,8 @@ require("hyprland.colors")
 -- https://wiki.hypr.land/Configuring/Variables/#general
 hl.config({
     general = {
-        gaps_in = 4,
-        gaps_out = 7,
+        gaps_in = 1,
+        gaps_out = 3,
         gaps_workspaces = 20,
 
         border_size = 2,
@@ -115,6 +115,11 @@ hl.config({
         on_focus_under_fullscreen = 2,
         allow_session_lock_restore = true,
         focus_on_activate = true,
+    },
+
+    -- Disable automatic HDR switching on fullscreen (prevents black screen blink)
+    render = {
+        cm_auto_hdr = 0,
     },
 
     -- https://wiki.hypr.land/Configuring/Variables/#binds
@@ -294,7 +299,7 @@ hl.bind(mainMod .. " + R", hl.dsp.exec_cmd("vicinae toggle"))
 
 hl.bind(mainMod .. " + V", hl.dsp.exec_cmd("vicinae vicinae://launch/clipboard/history"))
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("swaync-client -t -sw"))
-
+hl.bind("ALT + Tab", hl.dsp.exec_cmd("python3 /home/shubham/window_switcher.py"))
 
 -- Change wallpaper
 hl.bind(mainMod .. " + ALT + P", hl.dsp.exec_cmd("~/.config/bin/change-wall.sh ~/Pictures/Wallpapers"))

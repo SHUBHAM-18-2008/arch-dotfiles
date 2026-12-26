@@ -1,0 +1,15 @@
+[1]
+Active Tab Index=0
+Tab Count=1
+
+[1][Tabs][0]
+State=\x00\x00\x00\x04\x00\x00\x00\x00\x00\x02\x00\x00\x00\x01\xff\xff\xff\xff\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x01\x00\x00\x00\x1b\x00\x00\x00\xff\x00\x00\x00\x01\x00\x00\x00\x01\x00\x00\x01\x00\x00\xff\xff\xff\xff\x01\x00\x00\x00\x01\x00\x00\x00\x00\x00
+Urls=filenamesearch:?search=%2Fhome%2Fshubham%2F.local%2Fshare%2FSteam%2Fsteamapps%2Fcommon%2FRESIDENT EVIL 4  BIOHAZARD RE4&url=file%3A%2F%2F%2F&title=Search results for “%2Fhome%2Fshubham%2F.local%2Fshare%2FSteam%2Fsteamapps%2Fcommon%2FRESIDENT EVIL 4  BIOHAZARD RE4”
+
+[Number]
+NumberOfWindows=1
+
+[WindowProperties1]
+ClassName=DolphinMainWindow
+MenuBar=Disabled
+ObjectName=Dolphin#1

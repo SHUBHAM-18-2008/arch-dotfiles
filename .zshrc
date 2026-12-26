@@ -10,7 +10,7 @@ export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
 export ZSH="$HOME/.oh-my-zsh"
 
 # Set name of the theme to load.
-ZSH_THEME="powerlevel10k/powerlevel10k"
+ZSH_THEME=""
 
 # Uncomment the following line if you want to disable marking untracked files
 # under VCS as dirty. This makes repository status check for large repositories
@@ -79,3 +79,13 @@ if [ -n "$KITTY_WINDOW_ID" ] && [ -d "$HOME/Pictures/pokemon-gifs" ]; then
   [ -n "$gif" ] && kitten icat --align=left "$gif"
   command -v fastfetch >/dev/null && fastfetch --logo none
 fi
+
+# Single-line prompt
+PROMPT="[%n@%m %~]$ "
+
+# SLSsteam: Add wrapper to PATH
+export PATH="$HOME/.local/share/SLSsteam/path:$PATH"
+
+# >>> agy-byom (Antigravity Desktop App integration) >>>
+[ -f "/home/shubham/.config/agy-byom/env.sh" ] && . "/home/shubham/.config/agy-byom/env.sh"
+# <<< agy-byom <<<

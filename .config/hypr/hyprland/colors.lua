@@ -1,2 +1,2 @@
-active_border = "#919091"
-inactive_border = "#474748"
+active_border = "#939092"
+inactive_border = "#484648"

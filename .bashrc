@@ -15,3 +15,6 @@ if [ -n "$KITTY_WINDOW_ID" ] && [ -d "$HOME/Pictures/pokemon-gifs" ]; then
   [ -n "$gif" ] && kitten icat --align=left "$gif"
   command -v fastfetch >/dev/null && fastfetch --logo none
 fi
+
+# SLSsteam: Add wrapper to PATH
+export PATH="$HOME/.local/share/SLSsteam/path:$PATH"

@@ -1,21 +1,21 @@
 :root {
-  --cc-bg: #1f2021;
-  --noti-border-color: rgba(71, 71, 72, 1);
-  --noti-bg: 31,32,33;
+  --cc-bg: #201f21;
+  --noti-border-color: rgba(72, 70, 72, 1);
+  --noti-bg: 32,31,33;
   --noti-bg-alpha: 0.95;
-  --noti-bg-darker: #1b1b1d;
-  --noti-bg-hover: #2a2a2b;
-  --noti-bg-focus: rgba(52, 53, 54, 1);
-  --noti-close-bg: #2a2a2b;
-  --noti-close-bg-hover: #343536;
-  --text-color: #e4e2e3;
-  --text-color-disabled: #c8c6c7;
-  --bg-selected: #bec7d4;
+  --noti-bg-darker: #1c1b1d;
+  --noti-bg-hover: #2b292b;
+  --noti-bg-focus: rgba(54, 52, 54, 1);
+  --noti-close-bg: #2b292b;
+  --noti-close-bg-hover: #363436;
+  --text-color: #e6e1e3;
+  --text-color-disabled: #c9c5c7;
+  --bg-selected: #cbc3d5;
   --notification-icon-size: 64px;
   --notification-app-icon-size: calc(var(--notification-icon-size) / 3);
   --notification-group-icon-size: 32px;
   --mpris-album-art-overlay: rgba(0, 0, 0, 1);
-  --mpris-button-hover: rgba(190, 199, 212, 1);
+  --mpris-button-hover: rgba(203, 195, 213, 1);
   --mpris-album-art-icon-size: 96px;
   --widget-volume-row-icon-size: 24px;
 }

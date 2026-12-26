@@ -15,11 +15,7 @@
   ],
 
   "modules-center": [
-    "custom/cpu",
-    "custom/cpuinfo",
-    "memory",
-    "clock#time",
-    "clock#date"
+    "clock#time"
   ],
 
   "modules-right": [
@@ -116,7 +112,7 @@
     "format": "󱑂 {:%H:%M}",
     "tooltip": true,
     "on-click": "gnome-clocks",
-    "tooltip-format": "12-hour Format: {:%I:%M %p}",
+    "tooltip-format": "{:%A, %B %d, %Y}\n12-hour Format: {:%I:%M %p}",
     "min-length": 7,
     "max-length": 7
   },
